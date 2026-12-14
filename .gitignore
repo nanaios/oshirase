@@ -1,0 +1,7 @@
+/target
+
+# エディタ / OS
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
