@@ -9,6 +9,8 @@ repository = "https://github.com/nanaios/oshirase"
 authors = ["nanaios"]
 keywords = ["windows", "toast", "notification"]
 categories = ["os::windows-apis"]
+# crates.io に載せるのは、使うのに要るものだけにする。
+include = ["/src", "/examples", "/README.md", "/LICENSE"]
 
 [package.metadata.docs.rs]
 default-target = "x86_64-pc-windows-msvc"

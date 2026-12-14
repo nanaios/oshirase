@@ -13,7 +13,7 @@ Windows のトースト通知を、Rust で作った普通の exe（MSIX にパ�
 
 ```toml
 [target.'cfg(windows)'.dependencies]
-oshirase = { git = "https://github.com/nanaios/oshirase" }
+oshirase = "0.1"
 ```
 
 ```rust,no_run
